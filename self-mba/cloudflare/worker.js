@@ -185,10 +185,10 @@ const SYMBOLS = {
 };
 const FEEDS = [
   ['finance', 'India business finance stocks banks when:1d'],
-  ['geopolitics', 'geopolitics world conflict trade sanctions when:1d'],
+  ['geopolitics', 'geopolitics OR sanctions OR war OR diplomacy OR tariffs when:1d'],
   ['ai_tech', 'artificial intelligence technology companies when:1d'],
   ['economics', 'economy inflation RBI Federal Reserve GDP when:1d'],
-  ['markets', 'Sensex Nifty stock market today when:1d'],
+  ['markets', 'Sensex OR Nifty when:1d'],
   ['ipo', 'IPO India subscription listing when:1d'],
 ];
 const LESSONS = [
