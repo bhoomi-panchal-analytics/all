@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Global Strategist MBA</title>
+<meta name="claude:search" content="A personal six-month self-study MBA study space with courses, a finance model library, flashcards with spaced repetition, historical and business case studies, daily market briefings, and progress tracking across business, finance, private equity, economics, AI, quantitative finance, geopolitics, trade, marketing, psychology, history and Indian strategic thought. Each school has study notes, key formulas, self-test questions and free course links; a tracker records weeks, topics, study hours, assessments and a weighted grade. Clean white and light grey design with tomato highlights. Also a curriculum, syllabus, study planner and learning dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141414);--soft:light-dark(#f4f4f5,#1c1c1e);--ink:light-dark(#1d1d1f,#f0f0f0);--mut:light-dark(#646469,#a4a4a9);
+--tom:#ff6347;--tomt:light-dark(#c4391b,#ff8b74);--toml:light-dark(#fff0ec,#3a211b);
+--card:light-dark(#ffffff,#1c1c1e);--rule:light-dark(#e4e4e7,#2f2f33);
+--br:var(--tomt);--g:var(--tom);--gl:var(--toml);--b:var(--tomt);--bl:var(--soft);--t:var(--tom);--tl:var(--toml);--on:light-dark(#fff,#141414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em;color:var(--ink)}
+h1{font-size:clamp(32px,4.6vw,46px);letter-spacing:-.01em}h2{font-size:clamp(24px,3vw,30px)}h3{font-size:20px}
+a{color:var(--b);text-underline-offset:3px}p{max-width:68ch}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1160px;margin:0 auto}
+.scroll{overflow-x:auto}
+nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+@media(min-width:900px){nav{position:sticky;top:0}}
+nav .in{display:flex;gap:2px;align-items:center;padding-inline:max(5vw,16px);overflow-x:auto;max-width:none}
+nav b{flex:none;font-family:"Source Serif 4",serif;font-weight:600;font-size:18px;color:var(--br);margin-right:18px;white-space:nowrap}
+nav a{flex:none;color:var(--mut);text-decoration:none;padding:16px 9px;font-weight:500;font-size:15px;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink);border-bottom-color:var(--b)}
+.mut{color:var(--mut)}.sm{font-size:15px}
+.top>div:first-child{max-width:720px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;padding-bottom:24px;margin-bottom:32px;border-bottom:1px solid var(--rule)}
+label.f{display:flex;flex-direction:column;font-size:14px;color:var(--mut);gap:6px}
+input,select,textarea,button{font:inherit;font-size:16px;color:var(--ink)}
+input,select,textarea{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:9px 12px;min-height:44px}
+textarea{width:100%;min-height:64px;resize:vertical;line-height:1.5}
+input:hover,select:hover,textarea:hover{border-color:var(--mut)}
+button{background:var(--tomt);color:var(--on);border:0;border-radius:8px;padding:10px 20px;min-height:44px;font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--mut);border:1px solid var(--rule);font-weight:500}
+:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.board{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+@media(max-width:640px){.board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mo h4{margin:0 0 8px;font:600 12px/1.4 Inter,sans-serif;color:var(--br)}
+.mo h4 span{display:block;color:var(--ink);font-size:14px;font-weight:500;line-height:1.3;min-height:5.2em;margin-top:2px}
+.wk{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:13px;line-height:1.35;background:var(--card);min-height:64px}
+.wk:hover{border-color:var(--mut)}
+.wk b{display:block;font-size:12px;color:var(--mut)}
+.wk.done{background:var(--toml);border-color:var(--tom)}.wk.done b{color:var(--tomt)}
+.wk.now{border:2px solid var(--b);background:var(--bl)}.wk.now b{color:var(--b)}
+.figs{display:grid}
+.fig{border-bottom:1px solid var(--rule);padding:14px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.fig:first-child{border-top:1px solid var(--rule)}
+.fig span{color:var(--mut);font-size:15px}
+.fig b{font:600 30px/1 "Source Serif 4",serif;color:var(--ink);white-space:nowrap}
+.fig b small{font:400 15px Inter,sans-serif;color:var(--mut)}
+.bar{height:6px;background:var(--rule);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--g);border-radius:3px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:20px}
+.card h3{margin-bottom:.3em}
+.tint{background:var(--bl);border-color:transparent}
+.quote{font:italic 400 clamp(20px,2.4vw,26px)/1.45 "Source Serif 4",serif;color:var(--ink);max-width:46ch;margin:0;padding-left:20px;border-left:3px solid var(--tom)}
+ul.tight{margin:.4em 0;padding-left:1.2em}ul.tight li{margin:.2em 0}
+ul.tight li::marker{color:var(--mut)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;line-height:1.5}
+.chk input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--tom)}
+.chk:has(input:checked) span{color:var(--mut)}
+.cols{columns:2 300px;column-gap:36px}.cols .chk{break-inside:avoid}
+details.sc{border-bottom:1px solid var(--rule)}
+details.sc:first-child{border-top:1px solid var(--rule)}
+details.sc>summary{list-style:none;cursor:pointer;padding:20px 0;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:16px;align-items:center}
+details.sc>summary::-webkit-details-marker{display:none}
+details.sc>summary:hover h3{color:var(--b)}
+.num{font:600 22px/1 "Source Serif 4",serif;color:var(--br)}
+summary h3{margin:0;font-size:19px}summary p{margin:3px 0 0;font-size:15px;color:var(--mut)}
+.cnt{font-weight:600;font-size:14px;white-space:nowrap;color:var(--tomt)}
+.body{padding:0 0 28px 56px}
+@media(max-width:600px){.body{padding-left:0}}
+.grp{margin:20px 0}.grp h4{margin:0 0 6px;font:600 13px Inter,sans-serif;color:var(--br)}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:var(--bl);color:var(--b);font-weight:600;line-height:1.6}
+.res{display:grid;gap:10px}
+.res a{font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px 20px;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--g);padding-top:10px}
+.steps li b{display:block}
+.row{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr) 70px;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.row .bar{height:10px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.week{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;border-top:1px solid var(--rule);padding:22px 0}
+.week.now{background:var(--bl);padding-inline:16px;border-radius:10px;border-top-color:transparent}
+.week h3{font-size:19px;margin-bottom:.3em}
+.case{border-top:1px solid var(--rule);padding:20px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:700px){.case{grid-template-columns:minmax(0,1fr)}}
+.case select{width:100%}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+.flt button{background:transparent;color:var(--mut);border:1px solid var(--rule);font-weight:500;padding:8px 16px;border-radius:20px}
+.flt button[aria-pressed=true]{background:var(--b);color:var(--on);border-color:var(--b)}
+.book{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule)}
+.logf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px;align-items:end}
+.logf .wide{grid-column:1/-1}
+.ent{display:grid;grid-template-columns:110px 70px minmax(0,1fr) auto;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:center}
+@media(max-width:560px){.ent{grid-template-columns:auto auto minmax(0,1fr)}.ent button{grid-column:1/-1;justify-self:start}}
+.ent button{padding:6px 12px;min-height:36px}
+.total{font:600 60px/1 "Source Serif 4",serif;color:var(--tomt)}
+.gr{display:grid;grid-template-columns:minmax(0,1fr) 60px 110px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.gr input{width:100%}
+footer{border-top:1px solid var(--rule)}
+#status{font-size:14px}
+.stabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 18px;border-bottom:1px solid var(--rule)}
+.stabs button{background:none;color:var(--mut);border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 12px;font-weight:500}
+.stabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--tom)}
+dl.ki{margin:0;display:grid;gap:14px}dl.ki dt{font-weight:600}dl.ki dd{margin:2px 0 0;color:var(--ink)}
+pre.fx{background:var(--soft);border-radius:8px;padding:16px;font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;overflow-x:auto;margin:0}
+details.q{border:1px solid var(--rule);border-radius:10px;padding:0 16px;margin-bottom:10px;background:var(--card)}
+details.q>summary{cursor:pointer;padding:14px 0;font-weight:600;list-style-position:outside}
+details.q[data-s="1"]{border-color:var(--tom)}
+.qa{padding:0 0 14px}.qa p{margin:0 0 10px}
+.qb{display:flex;gap:8px;flex-wrap:wrap}.qb button{background:transparent;color:var(--mut);border:1px solid var(--rule);font-weight:500;padding:6px 14px;min-height:40px}
+.qb button[aria-pressed=true]{background:var(--tomt);color:var(--on);border-color:var(--tomt)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0;border-top:1px solid var(--rule)}
+.kpi{padding:18px 16px 18px 0;border-bottom:1px solid var(--rule)}
+.kpi b{display:block;font:600 34px/1.1 "Source Serif 4",serif}.kpi b small{font:400 15px Inter,sans-serif;color:var(--mut)}
+.kpi span{color:var(--mut);font-size:14px}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:center}
+.tr a{color:var(--ink);text-decoration:none;font-weight:500}.tr a:hover{color:var(--tomt)}
+.tr .bar{grid-column:1/-1}.tr small{grid-column:1/-1;color:var(--mut);font-size:13px}
+.ase{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:center}
+.ase button{padding:6px 12px;min-height:36px}
+.gr small{display:block;color:var(--mut);font-size:13px}
+nav .chips{margin-left:auto;display:flex;gap:8px;padding-left:12px;flex:none}
+.chip{flex:none;font-size:13px!important;padding:6px 12px!important;border-radius:20px;background:var(--toml);color:var(--tomt)!important;font-weight:600;border:0!important;white-space:nowrap;text-decoration:none}
+.ghostc{background:var(--soft);color:var(--mut)!important}
+.ccard{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--rule);border-radius:12px;padding:20px;background:var(--card)}
+.ccard:hover{border-color:var(--tom)}.ccard h3{margin:6px 0}.ccard p{margin:0 0 12px}
+.cwrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:40px;margin-top:8px}
+@media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}}
+.lnav{display:flex;flex-direction:column;gap:4px}
+.lnav button{background:none;color:var(--ink);border:0;border-radius:8px;text-align:left;font-weight:500;padding:10px 12px;display:flex;gap:10px;align-items:flex-start;line-height:1.35}
+.lnav button span{flex:none;width:22px;height:22px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:12px;color:var(--mut)}
+.lnav button[aria-pressed=true]{background:var(--toml)}.lnav button[aria-pressed=true] span{background:var(--tom);color:#fff}
+.lesson{max-width:760px}.lesson>p{margin:0 0 1em}
+.h4{margin:0 0 6px;font:600 13px Inter,sans-serif;color:var(--tomt)}
+.code{border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.codebar{display:flex;justify-content:space-between;align-items:center;padding:4px 4px 4px 14px;background:var(--soft);font-size:13px;color:var(--mut)}
+.codebar button{min-height:34px;padding:4px 12px}
+.code pre{margin:0;padding:16px;overflow-x:auto;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card)}
+fieldset.mcq{border:1px solid var(--rule);border-radius:10px;padding:10px 16px 12px;margin:0 0 12px}
+fieldset.mcq legend{font-weight:600;padding:0 6px}
+fieldset.mcq input{accent-color:var(--tom)}
+fieldset.mcq[data-ok="1"]{border-color:#3d9a5b}fieldset.mcq[data-ok="0"]{border-color:var(--tom)}
+.why{margin:8px 0 0;font-size:15px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
+.mrow{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--rule)}
+.mrow input{width:20px;height:20px;min-height:0;margin:3px 0 0;accent-color:var(--tom)}
+.mrow summary{cursor:pointer}.mrow p{margin:8px 0}
+.lv{font-size:12px;padding:1px 8px;border-radius:20px;background:var(--soft);color:var(--mut);white-space:nowrap}
+.lg .hook{color:var(--ink);font-style:italic}
+.lgm{color:var(--tomt);font-weight:700;text-align:center}
+.fbox{margin-top:24px}
+.fempty,.fcard{border:1px solid var(--rule);border-radius:14px;padding:clamp(20px,4vw,40px);background:var(--card);text-align:center}
+.fcard .front{font:600 clamp(20px,2.6vw,26px)/1.35 "Source Serif 4",serif;margin:18px auto;max-width:720px}
+.fcard .back{border-top:1px solid var(--rule);padding-top:18px;margin:0 auto 20px;max-width:720px;text-align:left;font-size:17px}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:640px;margin:0 auto}
+.rate button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;line-height:1.2}
+.fc{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;height:150px;align-items:end}
+.fc div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}
+.fc i{display:block;width:100%;background:var(--tom);border-radius:4px 4px 0 0;min-height:2px}
+.fc .sm{font-size:12px}
+.news{padding:16px 0;border-bottom:1px solid var(--rule)}.news p{margin:6px 0}
+.up{color:#2f8a4e;font-weight:600}.dn{color:var(--tomt);font-weight:600}
+@media(prefers-color-scheme:dark){.up{color:#6cc48f}}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:16px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .3s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav><div class="in"><b>Global Strategist MBA</b>
+<a href="#overview">Overview</a><a href="#plan">Roadmap</a><a href="#schools">Schools</a><a href="#courses">Courses</a><a href="#models">Models</a><a href="#cards">Flashcards</a><a href="#cases">Cases</a><a href="#news">News</a><a href="#library">Library</a><a href="#log">Log</a><a href="#tracker">Tracker</a><span class="chips"><a href="#tracker" id="scoreChip" class="chip">0 pts</a><span id="who" class="chip ghostc" hidden></span></span>
+</div></nav>
+
+<main>
+<!-- OVERVIEW -->
+<section id="v-overview" class="band"><div class="in">
+ <div class="top">
+  <div><h1>The Global Strategist MBA</h1>
+  <div class="mut">Business × Finance × AI × Geopolitics × History — six months, 4–5 hours a day, India as the primary market of application.</div></div>
+  <label class="f">Programme start date<input type="date" id="start" data-k="start"></label>
+ </div>
+ <div class="hero">
+  <div><div id="board" class="board"></div>
+   <p class="sm mut">Tap a week to open it in the roadmap. Filled = completed, outlined = this week.</p></div>
+  <div><div class="figs" id="figs"></div>
+   <div class="card tint" style="margin-top:20px" id="thisweek"></div></div>
+ </div>
+</div></section>
+
+<section id="v-overview-today" class="band" style="padding-top:0"><div class="in"><h2>Today</h2><div class="grid4" id="todayStrip"></div></div></section>
+
+<section id="v-overview2" class="band" style="background:var(--soft)"><div class="in">
+ <p class="quote">Education teaches you what is known. Independent thinking teaches you what to do when nobody knows what happens next.</p>
+ <h2 style="margin-top:36px">Every topic, seen four ways</h2>
+ <p>When you analyse a semiconductor company, read its financial statements, its AI demand, its geopolitical supply-chain exposure and its valuation together.</p>
+ <div class="grid4" id="persp"></div>
+</div></section>
+
+<section id="v-overview3" class="band"><div class="in">
+ <div class="grid2">
+  <div><h2>Four capabilities to prioritise</h2><div id="prio"></div>
+   <div class="card tint" style="margin-top:18px"><b>Depth before breadth.</b> You could spend six months reading about Napoleon, AI, private equity and geopolitics without becoming competent in any of them. Your technical specialisation stays quantitative finance and investment analysis; everything else makes you a stronger investor and strategist.</div></div>
+  <div><h2>How you learn: 70–20–10</h2><div id="ratio"></div>
+   <p class="sm mut">Refresh reading lists and cases monthly from newly published reports — e.g. OECD work on AI adoption and investment, and the WEF Future of Jobs research.</p></div>
+ </div>
+ <h2 style="margin-top:40px">How every lesson runs</h2>
+ <ol class="steps" id="lesson"></ol>
+ <p class="sm mut" style="margin-top:20px">This is an MBA-style education built to rigorous postgraduate standards — cases, quantitative assignments, examinations and projects — not an accredited MBA degree.</p>
+</div></section>
+
+<!-- ROADMAP -->
+<section id="v-plan" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Six-month roadmap</h1><div class="mut">26 weeks, cumulative: finance, AI and geopolitics continue after their designated month.</div></div><div class="cnt" data-c="weeks"></div></div>
+ <div id="months"></div>
+ <h2 style="margin-top:40px">Daily timetable, Monday–Saturday</h2>
+ <p class="mut">4 hours 45 minutes a day.</p>
+ <div id="daily"></div>
+ <div class="grid2" style="margin-top:32px">
+  <div><h3>Weekly subject rotation</h3><table class="stack"><thead><tr><th>Day</th><th>Main focus</th></tr></thead><tbody id="rot"></tbody></table></div>
+  <div><h3>Sunday: research and review</h3><ul class="tight"><li>Weekly revision.</li><li>One major case study.</li><li>Weekly market and geopolitical analysis.</li><li>Test yourself without notes.</li><li>Update your learning portfolio.</li></ul>
+  <h3 style="margin-top:20px">Daily reading</h3><p>The Economic Times plus at least two Substack articles — chosen to match the week's academic subject.</p></div>
+ </div>
+</div></section>
+
+<!-- SCHOOLS -->
+<section id="v-schools" class="band" hidden><div class="in">
+ <div class="top"><div><h1>The twelve schools</h1><div class="mut">Tick each topic once you can explain it without notes. Every school lists free university-quality material.</div></div><div class="cnt" data-c="topics"></div></div>
+ <div id="schoolList"></div>
+</div></section>
+
+<!-- CASES -->
+<section id="v-cases" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Case-study laboratory</h1><div class="mut">Learn by examining decisions made by real people and institutions.</div></div><div class="cnt" data-c="cases"></div></div>
+ <div class="card tint"><b>Every written case analysis covers:</b>
+ <ol class="steps" id="tmpl" style="margin-top:10px"></ol></div>
+ <div class="flt" id="cflt"></div>
+ <div id="caseList"></div>
+ <h1 style="margin-top:64px">Great lives, firms and empires</h1>
+ <p class="mut">Companies, billionaires, financier dynasties, rulers, inventors and cautionary tales — each read as a strategic decision-maker: the problem, the moves, the outcome and the lessons.</p>
+ <div class="flt" id="lgCats"></div>
+ <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 12px"><input type="search" id="lgSearch" placeholder="Search people, firms, eras, regions" style="flex:1 1 260px"><span class="sm mut" id="lgCount"></span></div>
+ <div id="lgList"></div>
+</div></section>
+
+
+<!-- COURSES -->
+<section id="v-courses" class="band" hidden><div class="in">
+ <div class="top" id="courseHead"><div><h1>Courses</h1><div class="mut">Structured courses: lessons from first principles, worked examples, Python code, pitfalls and graded quizzes.</div></div></div>
+ <div id="courseGrid" class="grid2"></div>
+ <div id="courseView" hidden></div>
+</div></section>
+
+<!-- MODELS -->
+<section id="v-models" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Finance model library</h1><div class="mut" id="mIntro"></div></div></div>
+ <p class="quote" id="mLesson"></p>
+ <h2 style="margin-top:40px">Which models to learn first</h2>
+ <p class="mut" id="mDepth"></p>
+ <div class="grid4" id="mFirst"></div>
+ <h2 style="margin-top:40px">Recommended learning sequence</h2>
+ <ol class="steps" id="mStages"></ol>
+ <div class="card tint" style="margin-top:20px" id="mStart"></div>
+ <h2 style="margin-top:48px">The library</h2>
+ <p class="mut">Tick a model once you can explain it and say when it fails.</p>
+ <input type="search" id="mSearch" placeholder="Search models — e.g. GARCH, Kelly, copula" style="width:100%;max-width:520px">
+ <div class="flt" id="mCats"></div>
+ <div id="mLib"></div>
+ <h2 style="margin-top:48px">Build a practical model library</h2>
+ <p class="mut">Don't just study the formulas. Implement each model in Python, test it on real data and document its limitations.</p>
+ <div id="mImpl"></div>
+ <div class="card tint" style="margin-top:24px"><b>Important:</b> <span id="mWarn"></span></div>
+ <div class="grid2" style="margin-top:40px"><div><h2>Core references</h2><ul class="tight" id="mRefs"></ul></div><div><h2>Online resources</h2><div class="res" id="mRes"></div></div></div>
+</div></section>
+
+<!-- FLASHCARDS -->
+<section id="v-cards" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Flashcards and spaced revision</h1><div class="mut">Every school, course, model and case becomes a card. Review what is due each day; easy cards come back later, hard ones sooner.</div></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><label class="f">Deck<select id="fDeck"></select></label><label class="f">New cards per day<input type="number" id="fNew" min="0" max="200" style="width:110px"></label></div></div>
+ <div class="kpis" id="fStats"></div>
+ <div id="fSession" class="fbox"></div>
+ <h3 style="margin-top:32px">Reviews due over the next 14 days</h3>
+ <div id="fForecast"></div>
+ <div class="grid2" style="margin-top:40px">
+  <div><h2>Make your own card</h2>
+   <form id="fForm" class="card" style="display:grid;gap:12px">
+    <label class="f">Front — question or term<textarea id="fFront" required style="min-height:70px"></textarea></label>
+    <label class="f">Back — answer<textarea id="fBack" required style="min-height:90px"></textarea></label>
+    <label class="f">Tag (optional)<input id="fTag" placeholder="e.g. Week 5, WACC"></label>
+    <div><button type="submit">Add card</button></div>
+   </form>
+   <p class="sm mut">How the schedule works: Again resets a card to tomorrow; Hard grows the interval slowly; Good multiplies it by the card's ease (starting at 2.5); Easy grows it faster. Cards reaching 21+ days are mature.</p></div>
+  <div><h2>Browse cards</h2><input type="search" id="fSearch" placeholder="Search cards in this deck" style="width:100%"><div id="fList"></div></div>
+ </div>
+</div></section>
+
+<!-- NEWS -->
+<section id="v-news" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Daily markets and world brief</h1><div class="mut">Finance, geopolitics, AI and technology, economics, stock markets, indices and IPOs — India and global.</div></div><label class="f">Briefing<select id="nDate"></select></label></div>
+ <div id="nBody"></div>
+ <div id="nJournal" style="margin-top:48px"></div>
+</div></section>
+
+<!-- LIBRARY -->
+<section id="v-library" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Personal academic library</h1><div class="mut">Don't read every book at once — that is a surprisingly popular way to accomplish very little.</div></div><div class="cnt" data-c="books"></div></div>
+ <div id="books"></div>
+ <h2 style="margin-top:40px">Free academic resources</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Resource</th><th>What to study</th></tr></thead><tbody id="free"></tbody></table></div>
+ <h2 style="margin-top:40px">Primary sources for current developments</h2>
+ <div class="grid4" id="prim"></div>
+</div></section>
+
+<!-- LOG -->
+<section id="v-log" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Study log</h1><div class="mut">Target: 28½ hours a week (4 h 45 m × 6 days), Sunday for review.</div></div><div class="cnt" data-c="hours"></div></div>
+ <form id="logform" class="logf card">
+  <label class="f">Date<input type="date" id="lDate" required></label>
+  <label class="f">Minutes<input type="number" id="lMin" min="5" max="900" step="5" value="90" required></label>
+  <label class="f">Block<select id="lBlock"></select></label>
+  <label class="f">School<select id="lSchool"></select></label>
+  <label class="f wide">What you did<input id="lNote" placeholder="e.g. Built the WACC section of the Reliance model"></label>
+  <div><button type="submit">Add session</button></div>
+ </form>
+ <h2 style="margin-top:32px">Hours by programme week</h2>
+ <div id="wkHours"></div>
+ <h2 style="margin-top:32px">Hours by school</h2>
+ <div id="scHours"></div>
+ <h2 style="margin-top:32px">Sessions</h2>
+ <div id="entries"></div>
+</div></section>
+
+<!-- GRADES -->
+<section id="v-tracker" class="band" hidden><div class="in">
+ <div class="top"><div><h1>Progress tracker</h1><div class="mut">Progress, assessments and grade in one place. Defend your conclusions, find the weaknesses in your models, and explain why an alternative decision might be better.</div></div></div>
+ <div class="kpis" id="kpis"></div>
+ <div class="grid2" style="margin-top:40px">
+  <div><h2>Progress by school</h2><p class="sm mut">Topics covered · self-test questions you knew · your confidence (1–5).</p><div id="trSchools"></div></div>
+  <div><h2>Progress by month</h2><div id="trMonths"></div><h2 style="margin-top:36px">Hours this week</h2><div id="trWeek"></div></div>
+ </div>
+ <div class="grid2" style="margin-top:48px">
+  <div><h2>Study score</h2><div id="scoreBig"></div><div id="scoreRows" style="margin-top:16px"></div></div>
+  <div><h2>Courses</h2><div id="trCourses"></div><h2 style="margin-top:32px">Flashcards, models and cases</h2><div id="trMore"></div></div>
+ </div>
+ <h2 style="margin-top:56px">Assessments</h2>
+ <p class="mut">Log every quiz, assignment, model, exam and case write-up. The average of each component feeds your weighted grade.</p>
+ <form id="asForm" class="logf card">
+  <label class="f">Date<input type="date" id="aDate" required></label>
+  <label class="f">Component<select id="aType"></select></label>
+  <label class="f">School<select id="aSchool"></select></label>
+  <label class="f">Score<input type="number" id="aScore" min="0" step="0.5" required></label>
+  <label class="f">Out of<input type="number" id="aMax" min="1" step="0.5" value="100" required></label>
+  <label class="f wide">Title<input id="aTitle" placeholder="e.g. Week 4 quiz — financial statements" required></label>
+  <label class="f wide">Feedback and what to fix<input id="aNote" placeholder="Weaknesses found, what you would do differently"></label>
+  <div><button type="submit">Add assessment</button></div>
+ </form>
+ <div class="grid2" style="margin-top:32px">
+  <div><h3>Weighted grade</h3><div class="total" id="gTotal">—</div><p class="sm mut" id="gNote"></p><div id="gRows"></div></div>
+  <div><h3>Assessment history</h3><div id="asList"></div></div>
+ </div>
+ <div class="grid2" style="margin-top:56px">
+  <div><h2>Graduation competencies</h2><div class="cnt" data-c="comp"></div><div id="comp"></div></div>
+  <div><h2>Final capstone</h2><p>A complete investment committee report on an Indian company, supported by financial modelling, quantitative analysis, AI-assisted research and geopolitical scenario analysis.</p><div class="cnt" data-c="cap"></div><div id="cap"></div></div>
+ </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in sm mut" style="display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between">
+ <span id="status">Loading your progress…</span>
+ <span>The goal is not to know a little about everything. It is to connect disciplines most people study separately.</span>
+</div></footer>
+
+<script src="data/courses1.js"></script>
+<script src="data/courses2.js"></script>
+<script src="data/models.js"></script>
+<script src="data/legends1.js"></script>
+<script src="data/legends2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

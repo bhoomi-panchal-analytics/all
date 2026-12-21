@@ -1,0 +1,18 @@
+# Optional: deploy with Wrangler instead of the dashboard/API.
+#   npx wrangler d1 execute self-mba --remote --file=schema.sql
+#   npx wrangler deploy
+name = "global-strategist-mba"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+GH_BASE = "https://raw.githubusercontent.com/bhoomi-panchal-analytics/all/main/self-mba/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "self-mba"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+
+[triggers]
+crons = ["47 10 * * 1-5"]
