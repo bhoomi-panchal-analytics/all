@@ -28,7 +28,7 @@ function ensure(env) {
       env.DB.prepare('CREATE TABLE IF NOT EXISTS docs (path TEXT PRIMARY KEY, parent TEXT NOT NULL, body TEXT NOT NULL, updated INTEGER NOT NULL)'),
       env.DB.prepare('CREATE INDEX IF NOT EXISTS docs_parent ON docs(parent)'),
       env.DB.prepare('CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT)'),
-      ...seed.map(([p, b]) => env.DB.prepare('INSERT OR IGNORE INTO docs(path,parent,body,updated) VALUES(?,?,?,?)').bind(p, 'news', JSON.stringify(JSON.parse(b)), Date.now())),
+      ...seed.map(([p, b]) => env.DB.prepare('INSERT INTO docs(path,parent,body,updated) VALUES(?,?,?,?) ON CONFLICT(path) DO UPDATE SET body=excluded.body, updated=excluded.updated WHERE docs.body<>excluded.body').bind(p, 'news', JSON.stringify(JSON.parse(b)), Date.now())),
     ]);
   })().catch(e => { ready = null; throw e; });
 }

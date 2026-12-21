@@ -1,608 +1,560 @@
 {
- "date": "2026-12-21",
- "asof": "Monday 21 December 2026, about 2:40 PM IST. Indian index levels in the table are the Friday 18 December close (today's session was still open; intraday moves are described in the headlines). Global equity figures are Friday 18 December closes, except Asian indices, which are today's (21 Dec) sessions. Brent, gold and silver are Monday 21 December morning quotes; other commodities and currencies are 18 December.",
- "lesson": "A good investor studies what happened. A great investor studies why it happened, what was already priced in, and what could happen next.",
- "summary": "Indian equities are lower on Monday as Brent crude climbs back above 90 dollars on renewed Middle East attacks on tankers and Saudi energy sites, with PSU banks and an Adani Enterprises block deal weighing; Asia rallied instead, following Wall Street's three-day rally into Friday. Global monetary policy is tightening in step (Fed, ECB and Bank of Japan all hiked this month; the RBI hiked 50 bp to 6 percent), while India battles CPI inflation above 6 percent and a record trade deficit. The holiday-shortened week brings US Q3 GDP and November PCE on Wednesday, a busy Indian IPO calendar led by Sagar Defence, and Anthropic's entry into the Nasdaq-100.",
- "headlines": {
-  "finance": [
-   {
-    "h": "Adani Enterprises slides after Rs 10,682 crore block deal",
-    "s": "About 4.94 crore shares, roughly 3.5 percent of Adani Enterprises, changed hands in a block deal at around Rs 2,250 per share, near a 5.7 percent discount to the prior close. The stock fell as much as 9 percent intraday to an eight-month low; the buyer and seller were not officially identified, though market participants suspected GQG Partners.",
-    "impact": "A large overhang sale tests how much domestic and foreign demand exists for Adani group paper and weighed on the Nifty on Monday.",
-    "src": {
-     "name": "Trendlyne",
-     "url": "https://trendlyne.com/posts/5990351/market-trades-lower-adani-ent-sees-3-5-stake-change-hands-in-rs-10682-crore-block-deal"
-    },
-    "date": "2026-12-21"
-   },
-   {
-    "h": "RBI minutes show broad backing for 50 bp hike to 6 percent",
-    "s": "Minutes of the 2-4 December MPC meeting, released on 18 December, show five members backed the 50 basis point hike in the repo rate to 6.00 percent and one preferred 25 bp. Members said controlling inflation, which has breached the 6 percent upper tolerance limit, must take priority over growth.",
-    "impact": "Higher borrowing costs for home, auto and corporate loans; supports bank net interest margins but pressures rate-sensitive sectors and bond prices.",
-    "src": {
-     "name": "GazeWire",
-     "url": "https://gazewire.com/economy/macroeconomics/rbi-minutes-show-broad-backing-for-50bps-hike-as-inflation-breaches-target-band"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "RBI allows Kotak Mahindra Bank to hold up to 9.99 percent in IndusInd and Ujjivan SFB",
-    "s": "On 18 December the RBI approved Kotak Mahindra Bank acquiring up to 9.99 percent of the paid-up capital or voting rights in each of IndusInd Bank and Ujjivan Small Finance Bank, with the approval valid until December 2027.",
-    "impact": "Watch for stake-building and possible consolidation in Indian private banking; relevant for IndusInd and Ujjivan shareholders.",
-    "src": {
-     "name": "C4S Courses current affairs",
-     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-2122-december-2026/"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "Anthropic joins the Nasdaq-100 today under fast-entry rules",
-    "s": "Anthropic enters the Nasdaq-100 effective 21 December as part of the annual reconstitution, alongside General Motors, Hilton, Kimberly-Clark and Medline; CoreWeave, Alnylam, DexCom, Microchip Technology and Old Dominion are removed. Analysts estimate index-fund demand of 12 billion to 18.7 billion dollars for Anthropic shares.",
-    "impact": "A live case study in index-inclusion flows and passive investing; Indian investors in US tech funds and Nasdaq-100 ETFs/FoFs get exposure automatically.",
-    "src": {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "Carlsberg India's Rs 3,673 crore IPO closes today",
-    "s": "The Carlsberg India offer, priced at Rs 404-425 per share and entirely an offer for sale, closes on 21 December, with allotment expected on 22 December and listing on 24 December. Reported day-3 subscription figures differ widely across sources depending on the time captured.",
-    "impact": "One of the larger consumer IPOs of the year; a test of appetite for beverage/alcobev stocks alongside listed peers United Breweries and Radico.",
-    "src": {
-     "name": "Groww",
-     "url": "https://groww.in/blog/carlsberg-india-ipo-day-3-subscription-status-timeline-and-key-issue-details"
-    },
-    "date": "2026-12-21"
-   }
-  ],
-  "geopolitics": [
-   {
-    "h": "Houthi and Iranian attacks on Saudi energy sites and tankers revive supply fears",
-    "s": "Houthi missile and drone attacks have targeted Saudi energy facilities, and Iran has escalated attacks on tankers in the Middle East. Brent jumped about 6 percent last week, its first weekly gain in three weeks, and Goldman Sachs said elevated shipping costs would likely persist until the conflict is resolved.",
-    "impact": "India imports most of its crude: higher oil widens the trade deficit, pressures the rupee and inflation, and hurts oil marketing companies, airlines and paints.",
-    "src": {
-     "name": "The Star (Reuters)",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/21/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks"
-    },
-    "date": "2026-12-21"
-   },
-   {
-    "h": "India and EU sign landmark free trade agreement",
-    "s": "The India-EU FTA was signed in Brussels on 16 December 2026 and now needs European Parliament consent, with ratification expected in 2027. The EU says it will remove or reduce tariffs on 96.6 percent of EU goods exports to India, while Indian textiles, apparel, leather, footwear, chemicals and engineering goods gain tariff cuts; Indian steel gets a duty-free quota but is not exempt from the EU carbon border tax (CBAM).",
-    "impact": "Long-term positive for Indian exporters in labour-intensive sectors; separate investment protection pact is still unresolved.",
-    "src": {
-     "name": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
-    },
-    "date": "2026-12-16"
-   },
-   {
-    "h": "Trump calls Taiwan-made chips 'made in China', Taiwan objects",
-    "s": "Discussing US chip export restrictions, President Trump repeatedly described Taiwanese chips as made in China. Taiwan's Foreign Ministry called it an erroneous narrative; analysts said there is no sign of a formal US policy shift, but the remarks raised questions for TSMC investors.",
-    "impact": "Adds headline risk to Taiwan and semiconductor supply chains that India's electronics and chip ambitions depend on.",
-    "src": {
-     "name": "US News (AP)",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-21/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy"
-    },
-    "date": "2026-12-21"
-   },
-   {
-    "h": "Russia and Ukraine agree temporary holiday ceasefires",
-    "s": "According to a weekly geopolitics newsletter, Russia and Ukraine agreed to three temporary holiday ceasefires negotiated with US involvement, the first from 24 December, even as Russia launched 311 long-range drones at Ukraine overnight on 20 December. This item comes from a newsletter and was not confirmed by a wire service in our search.",
-    "impact": "Any durable de-escalation could ease European energy and grain risk premiums; failure would keep them elevated.",
-    "src": {
-     "name": "Geopolitics Explained (newsletter)",
-     "url": "https://geopoliticsexplained.substack.com/p/this-week-in-geopolitics-20th-december"
-    },
-    "date": "2026-12-20"
-   },
-   {
-    "h": "Congress moves closer to tougher China AI-chip curbs",
-    "s": "Three export-control bills (AI Overwatch Act, Chip Security Act and MATCH Act) were included in the House and Senate versions of the FY2027 defence policy bill; the Chip Security Act would require location tracking on exported advanced AI chips. Reports differ on whether a final passage vote has occurred.",
-    "impact": "Tighter US controls shape where AI compute is built; India could benefit as a trusted destination but faces compliance requirements.",
-    "src": {
-     "name": "Bloomberg Tax",
-     "url": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
-    },
-    "date": "2026-12-17"
-   }
-  ],
-  "ai_tech": [
-   {
-    "h": "Anthropic enters Nasdaq-100; shares up sharply since November IPO",
-    "s": "Anthropic rose 12.78 percent on Friday ahead of joining the Nasdaq-100 today. CNBC notes the shares are up 68 percent since the company went public in November, and index-tracking funds must now buy the stock.",
-    "impact": "Shows how AI leaders are being absorbed into mainstream benchmarks, concentrating index risk in a few AI names.",
-    "src": {
-     "name": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "Micron falls despite record quarter as memory-peak fears grow",
-    "s": "Micron reported fiscal Q1 2027 revenue of 63.61 billion dollars and adjusted EPS of 39.93 dollars, above consensus, and announced its largest buyback ever, but shares fell about 6 percent as flat margin guidance fed fears that memory prices have peaked. Wells Fargo cut its Micron target from 1,400 to 860 dollars.",
-    "impact": "A classic 'priced in' lesson: strong results can still disappoint lofty expectations; affects global chip sentiment including SK hynix and Samsung.",
-    "src": {
-     "name": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "US states sue nine AI developers over frontier-model safety",
-    "s": "A coalition of four states led by New Mexico sued nine AI developers, including OpenAI, in federal court in Rhode Island on 16 December, asking that the companies be barred from releasing their most powerful systems until independent monitors verify safety.",
-    "impact": "Regulatory and legal risk for AI companies is rising; a template other jurisdictions, including India, may watch.",
-    "src": {
-     "name": "Bloomberg Government",
-     "url": "https://news.bgov.com/litigation/states-sue-ai-companies-over-extinction-level-model-impacts"
-    },
-    "date": "2026-12-16"
-   },
-   {
-    "h": "US export-control push follows hearings on Nvidia chip smuggling",
-    "s": "SiliconANGLE reports a Senate package of AI chip export-control bills advanced after weeks of hearings on Nvidia chips being smuggled to China; a Singapore-based Nvidia customer, Megaspeed, is reportedly under investigation. Other reports say the bills are riding on the defence bill and final passage status is unclear.",
-    "impact": "Could restrict data-centre chip supply chains in Asia; relevant to India's AI compute buildout.",
-    "src": {
-     "name": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling"
-    },
-    "date": "2026-12-20"
-   },
-   {
-    "h": "OpenAI reportedly pushed onto shorter chip-financing loans",
-    "s": "Tech digests report that private lenders are forcing OpenAI onto three-year rather than five-year chip-financing terms, with some demanding repayment before leases expire. This is from aggregator coverage and not confirmed by a primary source in our search.",
-    "impact": "Signals that credit markets are scrutinising the economics of AI infrastructure spending.",
-    "src": {
-     "name": "Bitdoze AI & Tech Digest",
-     "url": "https://www.bitdoze.com/news/2026-12-20/"
-    },
-    "date": "2026-12-20"
-   }
-  ],
-  "economics": [
-   {
-    "h": "India's CPI inflation above 6 percent and trade deficit at a record",
-    "s": "November CPI inflation was 6.17 percent, up from 6.09 percent in October and above the RBI's 6 percent upper limit for a second month. The merchandise trade deficit hit a record 49.63 billion dollars in November, driven by crude oil, gold and electronics imports.",
-    "impact": "Twin pressure on the RBI: tighter policy for longer, and pressure on the rupee from the external balance.",
-    "src": {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
-    },
-    "date": "2026-12-15"
-   },
-   {
-    "h": "Bank of Japan raises rates to 1.5 percent, highest since 1995",
-    "s": "The BoJ raised its policy rate by 25 bp to 1.5 percent on 18 December in a 7-2 vote, its third hike of 2026, as core inflation rose to 2.6 percent in November. The yen nonetheless stayed weak near 161 per dollar.",
-    "impact": "Higher Japanese yields can pull back global 'carry trade' capital, a risk for emerging-market flows including India.",
-    "src": {
-     "name": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "ECB hikes to 2.75 percent while Bank of England surprises with a hold",
-    "s": "On 17 December the ECB raised its deposit rate 25 bp to 2.75 percent, citing the energy shock, and projected 3.1 percent inflation in 2026 and 2027. The Bank of England held at 4 percent in a 5-4 vote despite markets pricing a hike, with UK inflation at 3.6 percent.",
-    "impact": "Global policy tightening in response to the energy shock raises the cost of capital worldwide and keeps pressure on EM currencies.",
-    "src": {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-    },
-    "date": "2026-12-17"
-   },
-   {
-    "h": "Fed hiked to 4.00-4.25 percent; dot plot signals two more hikes in 2027",
-    "s": "At its 9 December meeting the Fed raised the federal funds range 25 bp to 4.00-4.25 percent in a 12-0 vote, its second hike of 2026. The median dot for end-2027 rose to 4.6 percent, implying two more quarter-point hikes next year.",
-    "impact": "Higher US rates support the dollar and can draw capital away from emerging markets like India.",
-    "src": {
-     "name": "Chase",
-     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
-    },
-    "date": "2026-12-09"
-   },
-   {
-    "h": "China holds loan prime rates for 19th straight month",
-    "s": "The PBoC kept the one-year LPR at 3.00 percent and the five-year at 3.50 percent in December, unchanged since June 2025, as weak demand and bank margins limited easing. Outstanding yuan loan growth slowed to a record-low 4.6 percent.",
-    "impact": "Weak Chinese demand affects global commodity prices and Asian export competition with India.",
-    "src": {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/china-keeps-loan-prime-rates-015021719.html"
-    },
-    "date": "2026-12-21"
-   }
-  ],
-  "markets": [
-   {
-    "h": "Sensex, Nifty fall on oil and bond-yield worries; PSU banks lead losses",
-    "s": "At 9:51 am the Sensex was at 83,334.26 (down 320 points, 0.38 percent) and the Nifty 50 at 25,609.25 (down 0.46 percent); by 11:43 am losses had widened to about 0.48 percent and 0.55 percent. Nifty PSU Bank fell about 2.4 percent, with PNB, Union Bank, Bank of Baroda and Canara Bank among decliners.",
-    "impact": "Crude above 90 dollars and high yields hit rate- and oil-sensitive sectors; closing levels were not yet available at time of writing.",
-    "src": {
-     "name": "Kotak Neo",
-     "url": "https://kotakneo.com/news/market-news/market-midday-21-december-2026-sensex-and-nifty-50-in-red-as-high-oil-prices-and-bond-yields-hurt-sentiment"
-    },
-    "date": "2026-12-21"
-   },
-   {
-    "h": "HAL rallies while Adani stocks and PSU banks drag",
-    "s": "Hindustan Aeronautics gained about 4.4 percent intraday on Monday, standing out against weakness in Adani Enterprises and PSU banks.",
-    "impact": "Defence stocks continue to attract buying, a theme also behind this week's Sagar Defence IPO.",
-    "src": {
-     "name": "Univest",
-     "url": "https://univest.in/blogs/nifty-50-today-21-december-2026-index-slips-adani-enterprises-psu-banks-drag-hal-rallies"
-    },
-    "date": "2026-12-21"
-   },
-   {
-    "h": "FIIs net buyers of Rs 4,126 crore on Friday; December inflows near Rs 27,700 crore",
-    "s": "Provisional NSE data showed FIIs bought about Rs 4,126 crore net on 18 December while DIIs sold about Rs 151 crore. December FII buying so far is reported at Rs 27,744 crore, though the year remains a net outflow of over Rs 1.10 lakh crore.",
-    "impact": "Foreign buying has supported the rupee's recovery; reversal risk rises if US yields and the dollar climb further.",
-    "src": {
-     "name": "Quantsapp",
-     "url": "https://www.quantsapp.com/fii-dii"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "Wall Street posts best three-day run since April 2025",
-    "s": "The S&P 500 rose 1.46 percent to 7,301.33 on Friday and 3.3 percent for the week; the Nasdaq gained 1.92 percent and the Dow 1.23 percent. The rally carried through a record quadruple-witching options expiry, with all 11 S&P sectors higher.",
-    "impact": "Positive global risk sentiment lifted Asia on Monday but did not offset India-specific oil and Adani pressure.",
-    "src": {
-     "name": "CEO Economy",
-     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
-    },
-    "date": "2026-12-18"
-   },
-   {
-    "h": "Asian markets rally; KOSPI jumps 2.7 percent",
-    "s": "Asian indices closed higher on Monday: Nikkei 225 up 1.58 percent, KOSPI up 2.72 percent, Hang Seng up 0.89 percent and Shanghai Composite up 0.12 percent, following the Wall Street rally.",
-    "impact": "India underperformed regional peers today, highlighting its sensitivity to oil prices.",
-    "src": {
-     "name": "Squawk News",
-     "url": "https://squawknews.com/news/1114921-asian-markets-close-higher-nikkei-225-1-58-hang-seng-0-89-shanghai-composite-0-12-kosp"
-    },
-    "date": "2026-12-21"
-   }
-  ]
- },
- "ipos": [
-  {
-   "name": "Sagar Defence Engineering",
-   "exchange": "Mainboard, NSE/BSE",
-   "dates": "22-24 Dec 2026",
-   "price_band": "₹93–98",
-   "size": "₹3,409 crore",
-   "status": "upcoming; listing expected 30 Dec",
-   "note": "Largest issue of the week; lot 153 shares. Unofficial grey-market premium has fallen from about ₹27 (17 Dec) to single digits (19-21 Dec).",
-   "src": {
-    "name": "IPO Guru",
-    "url": "https://www.ipoguru.in/news/sagar-defence-engineering-ipo-opens-price-band-93-98"
-   }
-  },
-  {
-   "name": "Supreet Chemicals",
-   "exchange": "Mainboard, NSE/BSE",
-   "dates": "22-24 Dec 2026",
-   "price_band": "₹134–142",
-   "size": "₹400 crore (100% fresh issue)",
-   "status": "upcoming; listing tentatively 30 Dec",
-   "note": "Lot 105 shares; IIFL Capital is lead manager.",
-   "src": {
-    "name": "Groww",
-    "url": "https://groww.in/blog/supreet-chemicals-ipo-to-open-on-december-22-2026-check-price-band-issue-size-and-key-details"
-   }
-  },
-  {
-   "name": "Krishna Buildspace",
-   "exchange": "Mainboard, NSE/BSE",
-   "dates": "22-24 Dec 2026",
-   "price_band": "₹129–136",
-   "size": "about ₹134.6 crore (fresh issue plus small OFS)",
-   "status": "upcoming; listing tentatively 30 Dec",
-   "note": "Lot 110 shares; sources conflict on post-issue valuation.",
-   "src": {
-    "name": "5paisa",
-    "url": "https://www.5paisa.com/news/krishna-buildspace-announces-129-136-price-band-for-134-6-crore-ipo"
-   }
-  },
-  {
-   "name": "Carlsberg India",
-   "exchange": "Mainboard, NSE/BSE",
-   "dates": "17-21 Dec 2026",
-   "price_band": "₹404–425",
-   "size": "₹3,673 crore (offer for sale only)",
-   "status": "closes today; allotment 22 Dec, listing expected 24 Dec",
-   "note": "Lot 35 shares; reported subscription figures vary by source and time.",
-   "src": {
-    "name": "Groww",
-    "url": "https://groww.in/blog/carlsberg-india-ipo-day-3-subscription-status-timeline-and-key-issue-details"
-   }
-  },
-  {
-   "name": "Neptune Holidays",
-   "exchange": "SME",
-   "dates": "21-23 Dec 2026",
-   "price_band": "not verified",
-   "size": "₹33.18 crore",
-   "status": "open",
-   "note": "SME travel company issue.",
-   "src": {
-    "name": "Free Press Journal",
-    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
-   }
-  },
-  {
-   "name": "Ecofuel Systems India",
-   "exchange": "SME",
-   "dates": "21-23 Dec 2026",
-   "price_band": "not verified",
-   "size": "not verified",
-   "status": "open",
-   "note": "SME issue opening today.",
-   "src": {
-    "name": "Free Press Journal",
-    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
-   }
-  },
-  {
-   "name": "Maharaja Polyfab",
-   "exchange": "SME",
-   "dates": "22-24 Dec 2026",
-   "price_band": "not verified",
-   "size": "not verified",
-   "status": "upcoming",
-   "note": "SME issue.",
-   "src": {
-    "name": "Free Press Journal",
-    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
-   }
-  }
- ],
- "indices": {
-  "india": [
-   {
-    "name": "Nifty 50",
-    "level": "25,728.55",
-    "chg": "+0.27%",
-    "session": "18 Dec close (21 Dec intraday: 25,582.85, -0.57% at 10:29 am)"
-   },
-   {
-    "name": "BSE Sensex",
-    "level": "83,654.40",
-    "chg": "+0.08%",
-    "session": "18 Dec close (21 Dec intraday: 83,334.26, -0.38% at 9:51 am)"
-   },
-   {
-    "name": "Nifty Bank",
-    "level": "63,909.60",
-    "chg": "+0.52%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "Nifty IT",
-    "level": "32,692.70",
-    "chg": "+1.35%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "Nifty Midcap 100",
-    "level": "62,459.70",
-    "chg": "+0.57%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "Nifty Smallcap 100",
-    "level": "20,004.20",
-    "chg": "+0.83%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "India VIX",
-    "level": "13.39",
-    "chg": "-5.44%",
-    "session": "18 Dec close"
-   }
-  ],
-  "global": [
-   {
-    "name": "Dow Jones",
-    "level": "49,574.63",
-    "chg": "+1.23%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "S&P 500",
-    "level": "7,301.33",
-    "chg": "+1.46%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "Nasdaq Composite",
-    "level": "24,888.18",
-    "chg": "+1.92%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "FTSE 100",
-    "level": "10,684.84",
-    "chg": "+0.84%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "DAX",
-    "level": "25,464.88",
-    "chg": "+1.15%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "CAC 40",
-    "level": "8,154.31",
-    "chg": "+0.99%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "STOXX 600",
-    "level": "643.73",
-    "chg": "+1.13%",
-    "session": "18 Dec close"
-   },
-   {
-    "name": "Nikkei 225",
-    "level": "about 61,439 (midday)",
-    "chg": "+1.58%",
-    "session": "21 Dec close (% change); level is AP midday"
-   },
-   {
-    "name": "Hang Seng",
-    "level": "about 22,203 (midday)",
-    "chg": "+0.89%",
-    "session": "21 Dec close (% change); level is AP midday"
-   },
-   {
-    "name": "Shanghai Composite",
-    "level": "about 3,625 (midday)",
-    "chg": "+0.12%",
-    "session": "21 Dec close (% change); level is AP midday"
-   },
-   {
-    "name": "KOSPI",
-    "level": "about 5,290 (midday)",
-    "chg": "+2.72%",
-    "session": "21 Dec close (% change); level is AP midday"
-   }
-  ]
- },
+ "asof": "Monday 21 December 2026, about 4:30 PM IST (updated after the Indian close). Nifty 50 and Sensex are 21 Dec closing levels; Nifty Bank, Midcap and Smallcap are 21 Dec intraday readings (final closes not verified); Nifty IT and India VIX are 18 Dec closes. US and European equity figures are Friday 18 Dec closes; Nikkei and KOSPI are 21 Dec closes. Brent, WTI and gold are 21 Dec intraday quotes; copper, natural gas, DXY and yields are 18 Dec.",
+ "caveats": "Final 21 Dec closes for Nifty Bank, Nifty IT, Nifty Midcap 100, Nifty Smallcap 100 and India VIX were not verified; the table shows intraday readings or 18 Dec closes as labelled. Some outlets quote the closing-auction-session figures (Sensex 83,171.41, -0.58 percent; Nifty 25,553.70, -0.68 percent) rather than the official settle used here (Business Standard: 83,277.82 and 25,562.55). FII/DII provisional data for 21 Dec was not yet published at time of writing; the 18 Dec NSE figure (FII +4,126 crore, DII -151 crore) is shown, and another source reported different 18 Dec numbers. No verified 21 Dec rupee close was found; 92.24 is an early-trade quote, and Friday's close is reported as 92.38 or 92.35 depending on source. Brent quotes vary by timestamp (88.44 to 90.64 dollars during 21 Dec). Hang Seng close differs across sources (+0.71 to +0.89 percent). Sagar Defence's anchor amount was not yet reported. European and US markets had not closed for 21 Dec; US/Europe figures are 18 Dec closes. Price bands for SME IPOs (Neptune Holidays, Ecofuel Systems, Maharaja Polyfab) were not verified. The Russia-Ukraine ceasefire and OpenAI chip-loan items come from newsletters/aggregators and were not confirmed by a wire service; status of US AI chip export bills is reported inconsistently. Grey-market premiums are unofficial.",
  "commodities": [
   {
+   "chg": "early high $90.57 (+0.6%); later slipped below $90",
+   "level": "$89.87-90.64/bbl (intraday range)",
    "name": "Brent crude",
-   "level": "$90.50/bbl",
-   "chg": "+0.53%",
-   "session": "21 Dec, 01:16 GMT"
+   "session": "21 Dec intraday (18 Dec close: $90.02, week +6.2%)"
   },
   {
+   "chg": "+0.5%",
+   "level": "$81.09/bbl (Feb contract)",
    "name": "WTI crude",
-   "level": "$81.05/bbl",
-   "chg": "-0.56%",
-   "session": "18 Dec settle"
+   "session": "21 Dec early Asian trade"
   },
   {
+   "chg": "little changed",
+   "level": "$3,658.59/oz",
    "name": "Gold (spot)",
-   "level": "about $3,670/oz",
-   "chg": "marginally higher",
-   "session": "21 Dec morning (18 Dec: $3,673.60, -1.63%)"
+   "session": "21 Dec European morning (18 Dec: $3,673.60, -1.63%)"
   },
   {
-   "name": "Silver (spot)",
-   "level": "above $43/oz",
    "chg": "about +1%",
+   "level": "above $43/oz",
+   "name": "Silver (spot)",
    "session": "21 Dec morning"
   },
   {
-   "name": "Copper",
-   "level": "$5.47/lb",
    "chg": "+1.02%",
+   "level": "$5.47/lb",
+   "name": "Copper",
    "session": "18 Dec settle"
   },
   {
-   "name": "Natural gas (Henry Hub)",
-   "level": "$3.57/MMBtu",
    "chg": "-1.00% (week -10.07%)",
+   "level": "$3.57/MMBtu",
+   "name": "Natural gas (Henry Hub)",
    "session": "18 Dec settle"
   }
  ],
  "currencies": [
   {
+   "chg": "+14 paise (rupee stronger)",
+   "level": "92.24",
    "name": "USD/INR",
-   "level": "about 92.31",
-   "chg": "n/a",
-   "session": "18 Dec"
+   "session": "21 Dec early trade (opened 92.32; prior close reported at 92.38, another source 92.35); final 21 Dec close not verified"
   },
   {
-   "name": "Dollar index (DXY)",
-   "level": "106.45",
    "chg": "+0.38%",
+   "level": "106.45",
+   "name": "Dollar index (DXY)",
    "session": "18 Dec close"
   },
   {
-   "name": "EUR/USD",
-   "level": "1.0668",
    "chg": "-0.04%",
+   "level": "1.0668",
+   "name": "EUR/USD",
    "session": "18 Dec"
   },
   {
-   "name": "USD/JPY",
-   "level": "about 161.66",
    "chg": "n/a",
+   "level": "about 161.66",
+   "name": "USD/JPY",
    "session": "18 Dec, after BoJ hike"
   },
   {
-   "name": "US 10-year Treasury yield",
-   "level": "4.98%",
    "chg": "-1 bp",
+   "level": "4.98%",
+   "name": "US 10-year Treasury yield",
    "session": "18 Dec close"
   },
   {
-   "name": "India 10-year G-sec yield",
-   "level": "7.214%",
    "chg": "+0.11%",
+   "level": "7.214%",
+   "name": "India 10-year G-sec yield",
    "session": "18 Dec"
   }
  ],
- "watch": [
+ "date": "2026-12-21",
+ "exercise": "Build a daily regression for the last 2-3 years: Nifty 50 return (dependent) on Brent crude return, USD/INR return, US 10-year yield change, and the previous night's S&P 500 return. Check the sign and significance of Brent's coefficient, then test whether it became larger in months when Brent was above 85 dollars (add an interaction term). Compare the model's predicted Nifty move for today with the actual move and explain the residual (hint: Nifty closed -0.65 percent despite strong Asian and US cues; look at the Adani block deal and the 4 percent PSU bank fall). Remember that correlation does not prove causation.",
+ "headlines": {
+  "ai_tech": [
+   {
+    "date": "2026-12-18",
+    "h": "Anthropic enters Nasdaq-100; shares up sharply since November IPO",
+    "impact": "Shows how AI leaders are being absorbed into mainstream benchmarks, concentrating index risk in a few AI names.",
+    "s": "Anthropic rose 12.78 percent on Friday ahead of joining the Nasdaq-100 today. CNBC notes the shares are up 68 percent since the company went public in November, and index-tracking funds must now buy the stock.",
+    "src": {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "Micron falls despite record quarter as memory-peak fears grow",
+    "impact": "A classic 'priced in' lesson: strong results can still disappoint lofty expectations; affects global chip sentiment including SK hynix and Samsung.",
+    "s": "Micron reported fiscal Q1 2027 revenue of 63.61 billion dollars and adjusted EPS of 39.93 dollars, above consensus, and announced its largest buyback ever, but shares fell about 6 percent as flat margin guidance fed fears that memory prices have peaked. Wells Fargo cut its Micron target from 1,400 to 860 dollars.",
+    "src": {
+     "name": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/"
+    }
+   },
+   {
+    "date": "2026-12-16",
+    "h": "US states sue nine AI developers over frontier-model safety",
+    "impact": "Regulatory and legal risk for AI companies is rising; a template other jurisdictions, including India, may watch.",
+    "s": "A coalition of four states led by New Mexico sued nine AI developers, including OpenAI, in federal court in Rhode Island on 16 December, asking that the companies be barred from releasing their most powerful systems until independent monitors verify safety.",
+    "src": {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/litigation/states-sue-ai-companies-over-extinction-level-model-impacts"
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "h": "US export-control push follows hearings on Nvidia chip smuggling",
+    "impact": "Could restrict data-centre chip supply chains in Asia; relevant to India's AI compute buildout.",
+    "s": "SiliconANGLE reports a Senate package of AI chip export-control bills advanced after weeks of hearings on Nvidia chips being smuggled to China; a Singapore-based Nvidia customer, Megaspeed, is reportedly under investigation. Other reports say the bills are riding on the defence bill and final passage status is unclear.",
+    "src": {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling"
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "h": "OpenAI reportedly pushed onto shorter chip-financing loans",
+    "impact": "Signals that credit markets are scrutinising the economics of AI infrastructure spending.",
+    "s": "Tech digests report that private lenders are forcing OpenAI onto three-year rather than five-year chip-financing terms, with some demanding repayment before leases expire. This is from aggregator coverage and not confirmed by a primary source in our search.",
+    "src": {
+     "name": "Bitdoze AI & Tech Digest",
+     "url": "https://www.bitdoze.com/news/2026-12-20/"
+    }
+   }
+  ],
+  "economics": [
+   {
+    "date": "2026-12-15",
+    "h": "India's CPI inflation above 6 percent and trade deficit at a record",
+    "impact": "Twin pressure on the RBI: tighter policy for longer, and pressure on the rupee from the external balance.",
+    "s": "November CPI inflation was 6.17 percent, up from 6.09 percent in October and above the RBI's 6 percent upper limit for a second month. The merchandise trade deficit hit a record 49.63 billion dollars in November, driven by crude oil, gold and electronics imports.",
+    "src": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "Bank of Japan raises rates to 1.5 percent, highest since 1995",
+    "impact": "Higher Japanese yields can pull back global 'carry trade' capital, a risk for emerging-market flows including India.",
+    "s": "The BoJ raised its policy rate by 25 bp to 1.5 percent on 18 December in a 7-2 vote, its third hike of 2026, as core inflation rose to 2.6 percent in November. The yen nonetheless stayed weak near 161 per dollar.",
+    "src": {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/"
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "h": "ECB hikes to 2.75 percent while Bank of England surprises with a hold",
+    "impact": "Global policy tightening in response to the energy shock raises the cost of capital worldwide and keeps pressure on EM currencies.",
+    "s": "On 17 December the ECB raised its deposit rate 25 bp to 2.75 percent, citing the energy shock, and projected 3.1 percent inflation in 2026 and 2027. The Bank of England held at 4 percent in a 5-4 vote despite markets pricing a hike, with UK inflation at 3.6 percent.",
+    "src": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "h": "Fed hiked to 4.00-4.25 percent; dot plot signals two more hikes in 2027",
+    "impact": "Higher US rates support the dollar and can draw capital away from emerging markets like India.",
+    "s": "At its 9 December meeting the Fed raised the federal funds range 25 bp to 4.00-4.25 percent in a 12-0 vote, its second hike of 2026. The median dot for end-2027 rose to 4.6 percent, implying two more quarter-point hikes next year.",
+    "src": {
+     "name": "Chase",
+     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "h": "China holds loan prime rates for 19th straight month",
+    "impact": "Weak Chinese demand affects global commodity prices and Asian export competition with India.",
+    "s": "The PBoC kept the one-year LPR at 3.00 percent and the five-year at 3.50 percent in December, unchanged since June 2025, as weak demand and bank margins limited easing. Outstanding yuan loan growth slowed to a record-low 4.6 percent.",
+    "src": {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/china-keeps-loan-prime-rates-015021719.html"
+    }
+   }
+  ],
+  "finance": [
+   {
+    "date": "2026-12-21",
+    "h": "Adani Enterprises closes 5% lower after Rs 10,682 crore block deal",
+    "impact": "A large overhang sale tests how much domestic and foreign demand exists for Adani group paper and weighed on the Nifty on Monday.",
+    "s": "About 4.94 crore shares, roughly 3.5 percent of Adani Enterprises, changed hands in a block deal near a 5.7 percent discount to the prior close. The stock fell as much as 9 percent intraday and closed 5.03 percent lower at Rs 2,265.80 on the NSE, leading Nifty losers. The parties were not officially identified, though market participants suspected GQG Partners.",
+    "src": {
+     "name": "Trendlyne",
+     "url": "https://trendlyne.com/posts/5990351/market-trades-lower-adani-ent-sees-3-5-stake-change-hands-in-rs-10682-crore-block-deal"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "RBI minutes show broad backing for 50 bp hike to 6 percent",
+    "impact": "Higher borrowing costs for home, auto and corporate loans; supports bank net interest margins but pressures rate-sensitive sectors and bond prices.",
+    "s": "Minutes of the 2-4 December MPC meeting, released on 18 December, show five members backed the 50 basis point hike in the repo rate to 6.00 percent and one preferred 25 bp. Members said controlling inflation, which has breached the 6 percent upper tolerance limit, must take priority over growth.",
+    "src": {
+     "name": "GazeWire",
+     "url": "https://gazewire.com/economy/macroeconomics/rbi-minutes-show-broad-backing-for-50bps-hike-as-inflation-breaches-target-band"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "RBI allows Kotak Mahindra Bank to hold up to 9.99 percent in IndusInd and Ujjivan SFB",
+    "impact": "Watch for stake-building and possible consolidation in Indian private banking; relevant for IndusInd and Ujjivan shareholders.",
+    "s": "On 18 December the RBI approved Kotak Mahindra Bank acquiring up to 9.99 percent of the paid-up capital or voting rights in each of IndusInd Bank and Ujjivan Small Finance Bank, with the approval valid until December 2027.",
+    "src": {
+     "name": "C4S Courses current affairs",
+     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-2122-december-2026/"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "Anthropic joins the Nasdaq-100 today under fast-entry rules",
+    "impact": "A live case study in index-inclusion flows and passive investing; Indian investors in US tech funds and Nasdaq-100 ETFs/FoFs get exposure automatically.",
+    "s": "Anthropic enters the Nasdaq-100 effective 21 December as part of the annual reconstitution, alongside General Motors, Hilton, Kimberly-Clark and Medline; CoreWeave, Alnylam, DexCom, Microchip Technology and Old Dominion are removed. Analysts estimate index-fund demand of 12 billion to 18.7 billion dollars for Anthropic shares.",
+    "src": {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "h": "Carlsberg India's Rs 3,673 crore IPO closes 5.54 times subscribed",
+    "impact": "Healthy but not frenzied demand for a pure offer for sale; a test of appetite for alcobev stocks alongside United Breweries and Radico.",
+    "s": "The offer (price band Rs 404-425, entirely an offer for sale) drew bids for 33.51 crore shares against 6.05 crore on offer, an overall 5.54 times. Non-institutional investors led at 16.28 times and retail was 3.64 times. Allotment is due 22 December and listing on 24 December.",
+    "src": {
+     "name": "Dynamite News",
+     "url": "https://www.dynamitenews.com/business/carlsberg-india-ipo-subscribed-554-times-on-final-day-nii-demand-leads-at-1628-times"
+    }
+   }
+  ],
+  "geopolitics": [
+   {
+    "date": "2026-12-21",
+    "h": "Houthi and Iranian attacks on Saudi energy sites and tankers revive supply fears",
+    "impact": "India imports most of its crude: higher oil widens the trade deficit, pressures the rupee and inflation, and hurts oil marketing companies, airlines and paints.",
+    "s": "Houthi missile and drone attacks have targeted Saudi energy facilities, and Iran has escalated attacks on tankers in the Middle East. Brent jumped about 6 percent last week, its first weekly gain in three weeks, and Goldman Sachs said elevated shipping costs would likely persist until the conflict is resolved.",
+    "src": {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/21/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks"
+    }
+   },
+   {
+    "date": "2026-12-16",
+    "h": "India and EU sign landmark free trade agreement",
+    "impact": "Long-term positive for Indian exporters in labour-intensive sectors; separate investment protection pact is still unresolved.",
+    "s": "The India-EU FTA was signed in Brussels on 16 December 2026 and now needs European Parliament consent, with ratification expected in 2027. The EU says it will remove or reduce tariffs on 96.6 percent of EU goods exports to India, while Indian textiles, apparel, leather, footwear, chemicals and engineering goods gain tariff cuts; Indian steel gets a duty-free quota but is not exempt from the EU carbon border tax (CBAM).",
+    "src": {
+     "name": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "h": "Trump calls Taiwan-made chips 'made in China', Taiwan objects",
+    "impact": "Adds headline risk to Taiwan and semiconductor supply chains that India's electronics and chip ambitions depend on.",
+    "s": "Discussing US chip export restrictions, President Trump repeatedly described Taiwanese chips as made in China. Taiwan's Foreign Ministry called it an erroneous narrative; analysts said there is no sign of a formal US policy shift, but the remarks raised questions for TSMC investors.",
+    "src": {
+     "name": "US News (AP)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-21/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy"
+    }
+   },
+   {
+    "date": "2026-12-20",
+    "h": "Russia and Ukraine agree temporary holiday ceasefires",
+    "impact": "Any durable de-escalation could ease European energy and grain risk premiums; failure would keep them elevated.",
+    "s": "According to a weekly geopolitics newsletter, Russia and Ukraine agreed to three temporary holiday ceasefires negotiated with US involvement, the first from 24 December, even as Russia launched 311 long-range drones at Ukraine overnight on 20 December. This item comes from a newsletter and was not confirmed by a wire service in our search.",
+    "src": {
+     "name": "Geopolitics Explained (newsletter)",
+     "url": "https://geopoliticsexplained.substack.com/p/this-week-in-geopolitics-20th-december"
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "h": "Congress moves closer to tougher China AI-chip curbs",
+    "impact": "Tighter US controls shape where AI compute is built; India could benefit as a trusted destination but faces compliance requirements.",
+    "s": "Three export-control bills (AI Overwatch Act, Chip Security Act and MATCH Act) were included in the House and Senate versions of the FY2027 defence policy bill; the Chip Security Act would require location tracking on exported advanced AI chips. Reports differ on whether a final passage vote has occurred.",
+    "src": {
+     "name": "Bloomberg Tax",
+     "url": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+    }
+   }
+  ],
+  "markets": [
+   {
+    "date": "2026-12-21",
+    "h": "Sensex sheds 377 points, Nifty settles at 25,563 as PSU banks plunge 4%",
+    "impact": "India decoupled from a strong Asian session: oil near 90 dollars, high bond yields and bank-specific worries outweighed positive global cues.",
+    "s": "The Nifty 50 settled at 25,562.55, down 166 points or 0.65 percent, and the Sensex fell 376.58 points or 0.45 percent to 83,277.82. Nifty PSU Bank was the worst sector, down about 4 percent; pharma, healthcare, Bank Nifty and FMCG also underperformed, and broader markets fell more than the benchmarks.",
+    "src": {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "h": "PSU bank sell-off: FII-cap delay worries and Bank of Maharashtra cyber incident",
+    "impact": "Shows how policy expectations (a proposed rise in the foreign-investment cap from 20 to 49 percent) get priced in and then reversed; a governance/cyber event can hit a whole peer group.",
+    "s": "The Nifty PSU Bank index fell about 4 percent, reversing Friday's rally on reports of a higher FII cap, amid concerns the reform could be delayed. Bank of Maharashtra disclosed a cyber fraud of 1,113 transactions worth Rs 92.55 crore (most recovered) and its shares closed 6.21 percent lower at Rs 88.16.",
+    "src": {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/bank-nifty-index-falls-over-700-points-as-bank-of-maharashtra-cyber-fraud-triggers-selling-in-psu-banks"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "FIIs net buyers of Rs 4,126 crore on Friday; December inflows near Rs 27,700 crore",
+    "impact": "Foreign buying has supported the rupee's recovery; reversal risk rises if US yields and the dollar climb further.",
+    "s": "Provisional NSE data showed FIIs bought about Rs 4,126 crore net on 18 December while DIIs sold about Rs 151 crore. December FII buying so far is reported at Rs 27,744 crore, though the year remains a net outflow of over Rs 1.10 lakh crore.",
+    "src": {
+     "name": "Quantsapp",
+     "url": "https://www.quantsapp.com/fii-dii"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "h": "Wall Street posts best three-day run since April 2025",
+    "impact": "Positive global risk sentiment lifted Asia on Monday but did not offset India-specific oil and Adani pressure.",
+    "s": "The S&P 500 rose 1.46 percent to 7,301.33 on Friday and 3.3 percent for the week; the Nasdaq gained 1.92 percent and the Dow 1.23 percent. The rally carried through a record quadruple-witching options expiry, with all 11 S&P sectors higher.",
+    "src": {
+     "name": "CEO Economy",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "h": "Asian markets rally; KOSPI jumps 2.7 percent",
+    "impact": "India underperformed regional peers today, highlighting its sensitivity to oil prices and domestic bank-specific news.",
+    "s": "Asian indices closed higher on Monday: Nikkei 225 up 1.58 percent, KOSPI up 2.72 percent, Hang Seng up 0.89 percent and Shanghai Composite up 0.12 percent, following the Wall Street rally.",
+    "src": {
+     "name": "Squawk News",
+     "url": "https://squawknews.com/news/1114921-asian-markets-close-higher-nikkei-225-1-58-hang-seng-0-89-shanghai-composite-0-12-kosp"
+    }
+   }
+  ]
+ },
+ "indices": {
+  "global": [
+   {
+    "chg": "+1.23%",
+    "level": "49,574.63",
+    "name": "Dow Jones",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+1.46%",
+    "level": "7,301.33",
+    "name": "S&P 500",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+1.92%",
+    "level": "24,888.18",
+    "name": "Nasdaq Composite",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+0.84%",
+    "level": "10,684.84",
+    "name": "FTSE 100",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+1.15%",
+    "level": "25,464.88",
+    "name": "DAX",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+0.99%",
+    "level": "8,154.31",
+    "name": "CAC 40",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+1.13%",
+    "level": "643.73",
+    "name": "STOXX 600",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "+1.58%",
+    "level": "61,438.71",
+    "name": "Nikkei 225",
+    "session": "21 Dec close"
+   },
+   {
+    "chg": "+0.71% to +0.89%",
+    "level": "about 22,163-22,186",
+    "name": "Hang Seng",
+    "session": "21 Dec late session/close; sources conflict"
+   },
+   {
+    "chg": "+0.12%",
+    "level": "about 3,625 (midday)",
+    "name": "Shanghai Composite",
+    "session": "21 Dec close (% change); level is AP midday"
+   },
+   {
+    "chg": "+2.72%",
+    "level": "5,290.34",
+    "name": "KOSPI",
+    "session": "21 Dec close"
+   }
+  ],
+  "india": [
+   {
+    "chg": "-0.65% (-166 pts)",
+    "level": "25,562.55",
+    "name": "Nifty 50",
+    "session": "21 Dec close"
+   },
+   {
+    "chg": "-0.45% (-376.58 pts)",
+    "level": "83,277.82",
+    "name": "BSE Sensex",
+    "session": "21 Dec close"
+   },
+   {
+    "chg": "about -1.15%",
+    "level": "about 63,100-63,200",
+    "name": "Nifty Bank",
+    "session": "21 Dec intraday (18 Dec close: 63,909.60, +0.52%); final close not verified"
+   },
+   {
+    "chg": "about -4%",
+    "level": "about 9,161-9,169 (intraday low)",
+    "name": "Nifty PSU Bank",
+    "session": "21 Dec (Business Standard headline: index plunged 4%)"
+   },
+   {
+    "chg": "+1.35%",
+    "level": "32,692.70",
+    "name": "Nifty IT",
+    "session": "18 Dec close"
+   },
+   {
+    "chg": "-1.19%",
+    "level": "61,716.35",
+    "name": "Nifty Midcap 100",
+    "session": "21 Dec midday (18 Dec close: 62,459.70); final close not verified"
+   },
+   {
+    "chg": "-0.72%",
+    "level": "19,860.70",
+    "name": "Nifty Smallcap 100",
+    "session": "21 Dec midday (18 Dec close: 20,004.20); final close not verified"
+   },
+   {
+    "chg": "-5.44%",
+    "level": "13.39",
+    "name": "India VIX",
+    "session": "18 Dec close (21 Dec close not verified)"
+   }
+  ]
+ },
+ "ipos": [
   {
-   "item": "US Q3 GDP and November PCE inflation (Wednesday 23 Dec, 8:30 am ET / 7 pm IST)",
-   "why": "The Fed's preferred inflation gauge; consensus sees core PCE at 0.2% m/m. A hot print would reinforce the 2027 hike path, lift the dollar and pressure EM flows."
+   "dates": "22-24 Dec 2026",
+   "exchange": "Mainboard, NSE/BSE",
+   "name": "Sagar Defence Engineering",
+   "note": "Largest issue of the week; lot 153 shares. About 45% of the issue reserved for anchors, whose bidding was on 21 Dec (amount raised not yet verified). Fresh issue cut to Rs 1,200 crore after a Rs 300 crore pre-IPO placement; rest is OFS. Unofficial GMP fell from about Rs 27 (mid-Dec) to about Rs 4 (20 Dec).",
+   "price_band": "₹93–98",
+   "size": "₹3,409 crore",
+   "src": {
+    "name": "IPO Guru",
+    "url": "https://www.ipoguru.in/news/sagar-defence-engineering-ipo-opens-price-band-93-98"
+   },
+   "status": "opens 22 Dec; listing expected 30 Dec"
   },
   {
-   "item": "Brent crude around 90 dollars and Middle East attacks",
-   "why": "Every sustained move in oil feeds India's inflation, trade deficit, rupee and OMC/airline earnings."
+   "dates": "22-24 Dec 2026",
+   "exchange": "Mainboard, NSE/BSE",
+   "name": "Supreet Chemicals",
+   "note": "Lot 105 shares; IIFL Capital is lead manager.",
+   "price_band": "₹134–142",
+   "size": "₹400 crore (100% fresh issue)",
+   "src": {
+    "name": "Groww",
+    "url": "https://groww.in/blog/supreet-chemicals-ipo-to-open-on-december-22-2026-check-price-band-issue-size-and-key-details"
+   },
+   "status": "upcoming; listing tentatively 30 Dec"
   },
   {
-   "item": "Indian IPO week: Sagar Defence, Supreet Chemicals, Krishna Buildspace (22-24 Dec); Carlsberg India allotment and listing (22 and 24 Dec)",
-   "why": "Subscription levels and listing gains are a real-time gauge of retail and institutional risk appetite."
+   "dates": "22-24 Dec 2026",
+   "exchange": "Mainboard, NSE/BSE",
+   "name": "Krishna Buildspace",
+   "note": "Lot 110 shares; sources conflict on post-issue valuation.",
+   "price_band": "₹129–136",
+   "size": "about ₹134.6 crore (fresh issue plus small OFS)",
+   "src": {
+    "name": "5paisa",
+    "url": "https://www.5paisa.com/news/krishna-buildspace-announces-129-136-price-band-for-134-6-crore-ipo"
+   },
+   "status": "upcoming; listing tentatively 30 Dec"
   },
   {
-   "item": "Anthropic's first day in the Nasdaq-100 (21 Dec) and holiday-shortened US trading (early close Thursday, closed Friday for Christmas)",
-   "why": "Index-inclusion flows and thin holiday liquidity can exaggerate moves."
+   "dates": "17-21 Dec 2026",
+   "exchange": "Mainboard, NSE/BSE",
+   "name": "Carlsberg India",
+   "note": "Lot 35 shares. Final-day subscription 5.54x overall; NII 16.28x, retail 3.64x.",
+   "price_band": "₹404–425",
+   "size": "₹3,673 crore (offer for sale only)",
+   "src": {
+    "name": "Dynamite News",
+    "url": "https://www.dynamitenews.com/business/carlsberg-india-ipo-subscribed-554-times-on-final-day-nii-demand-leads-at-1628-times"
+   },
+   "status": "closed 21 Dec; 5.54x subscribed; allotment 22 Dec, listing expected 24 Dec"
   },
   {
-   "item": "FII flow trend and USD/INR",
-   "why": "FIIs have been December buyers; a stronger dollar after BoJ/Fed tightening could reverse that."
+   "dates": "21-23 Dec 2026",
+   "exchange": "SME",
+   "name": "Neptune Holidays",
+   "note": "SME travel company issue.",
+   "price_band": "not verified",
+   "size": "₹33.18 crore",
+   "src": {
+    "name": "Free Press Journal",
+    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
+   },
+   "status": "open"
   },
   {
-   "item": "Adani group block-deal follow-through",
-   "why": "Identity of seller and buyers, and whether more supply comes, will shape group stocks and sentiment."
+   "dates": "21-23 Dec 2026",
+   "exchange": "SME",
+   "name": "Ecofuel Systems India",
+   "note": "SME issue opening today.",
+   "price_band": "not verified",
+   "size": "not verified",
+   "src": {
+    "name": "Free Press Journal",
+    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
+   },
+   "status": "open"
+  },
+  {
+   "dates": "22-24 Dec 2026",
+   "exchange": "SME",
+   "name": "Maharaja Polyfab",
+   "note": "SME issue.",
+   "price_band": "not verified",
+   "size": "not verified",
+   "src": {
+    "name": "Free Press Journal",
+    "url": "https://freepressjournal.in/business/ipo-rush-continues-with-six-issues-worth-4089-crore-sagar-defence-engineering-leads-this-weeks-line-up"
+   },
+   "status": "upcoming"
   }
  ],
- "scenarios": [
-  {
-   "name": "Bullish",
-   "tone": "positive",
-   "points": [
-    "Middle East attacks ease and Brent falls back toward the 80s, easing India's inflation and trade-deficit worries.",
-    "US PCE comes in soft, cooling expectations for 2027 Fed hikes and weakening the dollar.",
-    "FII buying continues and IPO demand stays strong, supporting midcaps and PSU banks rebound."
-   ]
-  },
-  {
-   "name": "Sideways",
-   "tone": "neutral",
-   "points": [
-    "Holiday-thin trading keeps Nifty range-bound near recent levels as investors wait for January.",
-    "Oil stays near 90 dollars without a fresh shock; positive global cues offset domestic inflation worries.",
-    "Stock-specific action (IPOs, defence, Adani) dominates over index moves."
-   ]
-  },
-  {
-   "name": "Bearish",
-   "tone": "negative",
-   "points": [
-    "Further attacks push Brent sharply higher, widening the trade deficit and weakening the rupee.",
-    "Hot US PCE/GDP data and a stronger dollar trigger FII selling.",
-    "Indian CPI stays above 6 percent, raising odds of more RBI tightening and higher bond yields, hitting banks and rate-sensitive stocks."
-   ]
-  }
- ],
+ "lesson": "A good investor studies what happened. A great investor studies why it happened, what was already priced in, and what could happen next.",
  "perspectives": [
   {
    "role": "Economist",
@@ -614,7 +566,7 @@
   },
   {
    "role": "Quant analyst",
-   "take": "Today's divergence (Asia up 1-3 percent, India down about 0.5 percent) is a natural experiment: measure how much of Nifty's daily return is explained by Brent returns versus global equity (S&P 500 overnight) returns, and whether index-inclusion events like Anthropic's create predictable pre- and post-inclusion price patterns."
+   "take": "Today's divergence (KOSPI +2.7 percent, Nikkei +1.6 percent, Nifty -0.65 percent) is a natural experiment: measure how much of Nifty's daily return is explained by Brent returns versus the overnight S&P 500 return, and how much is idiosyncratic (PSU bank and Adani news). Index-inclusion events like Anthropic's also create testable pre- and post-inclusion price patterns."
   },
   {
    "role": "Risk analyst",
@@ -626,7 +578,35 @@
   "Micron beat estimates and still fell about 6 percent. What expectations were already priced in, and how would you check that before results?",
   "If Brent stays above 90 dollars for three months, which Indian sectors and macro indicators (CPI, trade deficit, rupee) would you expect to change, and in which direction?"
  ],
- "exercise": "Build a daily regression for the last 2-3 years: Nifty 50 return (dependent) on Brent crude return, USD/INR return, US 10-year yield change, and the previous night's S&P 500 return. Check the sign and significance of Brent's coefficient, then test whether it became larger in months when Brent was above 85 dollars (add an interaction term). Compare the model's predicted Nifty move for today with the actual move and explain the residual (hint: Adani block deal, PSU banks). Remember that correlation does not prove causation.",
+ "scenarios": [
+  {
+   "name": "Bullish",
+   "points": [
+    "Middle East attacks ease and Brent falls back toward the 80s, easing India's inflation and trade-deficit worries.",
+    "US PCE comes in soft, cooling expectations for 2027 Fed hikes and weakening the dollar.",
+    "FII buying continues and IPO demand stays strong, supporting midcaps and PSU banks rebound."
+   ],
+   "tone": "positive"
+  },
+  {
+   "name": "Sideways",
+   "points": [
+    "Holiday-thin trading keeps Nifty range-bound near recent levels as investors wait for January.",
+    "Oil stays near 90 dollars without a fresh shock; positive global cues offset domestic inflation worries.",
+    "Stock-specific action (IPOs, defence, Adani) dominates over index moves."
+   ],
+   "tone": "neutral"
+  },
+  {
+   "name": "Bearish",
+   "points": [
+    "Further attacks push Brent sharply higher, widening the trade deficit and weakening the rupee.",
+    "Hot US PCE/GDP data and a stronger dollar trigger FII selling.",
+    "Indian CPI stays above 6 percent, raising odds of more RBI tightening and higher bond yields, hitting banks and rate-sensitive stocks."
+   ],
+   "tone": "negative"
+  }
+ ],
  "sources": [
   {
    "name": "Trendlyne",
@@ -919,7 +899,113 @@
   {
    "name": "Vista Partners",
    "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+  },
+  {
+   "name": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-21-sensex-closed-376-pts-lower-nifty-50-ends-at-25-553-adani-enterprises-leads-pack-of-losers/article-205392/"
+  },
+  {
+   "name": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1183686"
+  },
+  {
+   "name": "DSIJ",
+   "url": "https://insights.dsij.in/dsijarticledetail/sensex-slumps-481-points-nifty-50-slips-below-25600-psu-banks-under-pressure-61106"
+  },
+  {
+   "name": "Outlook Money",
+   "url": "https://www.outlookmoney.com/invest/bank-nifty-index-falls-over-700-points-as-bank-of-maharashtra-cyber-fraud-triggers-selling-in-psu-banks"
+  },
+  {
+   "name": "Startup Fortune",
+   "url": "https://startupfortune.com/bank-of-maharashtras-cyber-incident-filing-drags-the-nifty-psu-bank-index-down-4/"
+  },
+  {
+   "name": "TheReader.AI",
+   "url": "https://thereader.ai/news/market/psu-bank-stocks-crash-up-to-65-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers-6b28f2d88cced4d0e6bd7e51"
+  },
+  {
+   "name": "Dynamite News",
+   "url": "https://www.dynamitenews.com/business/carlsberg-india-ipo-subscribed-554-times-on-final-day-nii-demand-leads-at-1628-times"
+  },
+  {
+   "name": "Indian Opinion",
+   "url": "https://indianopinion.org/carlsberg-india-ipo-subscribed-5-54-times-on-final-day"
+  },
+  {
+   "name": "Daily Pioneer",
+   "url": "https://dailypioneer.com/business/rupee-rises-14-paise-to-9224-against-us-dollar-in-early-trade"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/finance/news/rupee-rises-14-paise-to-92-24-against-us-dollar-during-early-trade-126122100146_1.html"
+  },
+  {
+   "name": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40074861"
+  },
+  {
+   "name": "Rio Times",
+   "url": "https://www.riotimesonline.com/brent-hovers-near-us90-tanker-risk-grows"
+  },
+  {
+   "name": "Invezz",
+   "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+  },
+  {
+   "name": "ADVFN",
+   "url": "https://uk.advfn.com/market-news/article/28219/european-stocks-edge-higher-as-defence-and-technology-shares-advance-ahead-of-us-inflation-data-dax-cac-ftse100"
+  },
+  {
+   "name": "PANews",
+   "url": "https://panews.io/articles/01a29752-804c-7210-b86a-6c7e229f5146"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "Anand Rathi",
+   "url": "https://anandrathi.com/ipo/sagar-defence-engineering-ltd-ipo-details"
+  },
+  {
+   "name": "IPOWiz",
+   "url": "https://www.ipowiz.in/ipo/gmp/sagar-defence-engineering-ipo"
   }
  ],
- "caveats": "Today's (21 Dec) Indian closing levels were not available at about 2:40 PM IST; index table shows the 18 Dec close with intraday snapshots noted. Intraday Sensex/Nifty levels differ across sources because they were captured at different times. India VIX on 18 Dec is 13.39 per Groww/Anand Rathi but 13.42 (-5.65%) per HDFC Sky. European closing levels differ between sources (e.g., another feed gives STOXX 600 644.30 +1.22%, DAX 25,479.01, CAC 8,166.34, FTSE 10,707.22); figures used are from Yahoo Finance/Trading Economics. Asian index levels are AP midday readings; the % changes are closing figures from Squawk News. WTI settle differs slightly by source (81.05 vs 81.25 for the January contract). Gold and silver are approximate spot quotes. USD/INR 92.31 (18 Dec) comes from a news report, not an RBI reference rate; no verified 21 Dec rupee quote was found. FII/DII figures for 18 Dec conflict across sources (one social post shows FII +1,472.66 crore, DII +1,350.49 crore); the NSE provisional figure of +4,126/-151 crore is used. Carlsberg India day-3 subscription figures conflict (3.82x to 24.33x) and are omitted. Price bands for SME IPOs (Neptune Holidays, Ecofuel Systems, Maharaja Polyfab) were not verified. The Russia-Ukraine ceasefire and OpenAI chip-loan items come from newsletters/aggregators and were not confirmed by a wire service; status of the US AI chip export bills (passed by Senate vs pending in the defence bill) is reported inconsistently. Grey-market premiums are unofficial. No fresh Indian GDP figure, Nifty Midcap 150, CSI 300 or FTSE/STOXX weekly figures were verified."
+ "summary": "Indian equities closed lower on Monday, with the Nifty 50 down 0.65 percent at 25,562.55 and the Sensex down 376.58 points at 83,277.82, while Asia rallied (KOSPI +2.72 percent, Nikkei +1.58 percent) on Wall Street's three-day run. India's underperformance came from home-grown pressures: Brent hovering near 90 dollars on Middle East tanker and Saudi energy attacks, a roughly 4 percent slide in the Nifty PSU Bank index, and a Rs 10,682 crore block deal that sent Adani Enterprises down 5 percent. Global monetary policy is tightening in step (Fed, ECB and Bank of Japan hiked this month; the RBI hiked 50 bp to 6 percent) as India battles CPI above 6 percent and a record trade deficit. The holiday-shortened week brings US Q3 GDP and PCE on Wednesday, the Sagar Defence IPO from tomorrow, Carlsberg India's listing on 24 Dec after a 5.54x subscription, and Anthropic's first day in the Nasdaq-100.",
+ "watch": [
+  {
+   "item": "US Q3 GDP and November PCE inflation (Wednesday 23 Dec, 8:30 am ET / 7 pm IST)",
+   "why": "The Fed's preferred inflation gauge; consensus sees core PCE at 0.2% m/m. A hot print would reinforce the 2027 hike path, lift the dollar and pressure EM flows."
+  },
+  {
+   "item": "Brent crude around 90 dollars and Middle East attacks",
+   "why": "Every sustained move in oil feeds India's inflation, trade deficit, rupee and OMC/airline earnings."
+  },
+  {
+   "item": "Indian IPO week: Sagar Defence, Supreet Chemicals, Krishna Buildspace (22-24 Dec); Carlsberg India allotment and listing (22 and 24 Dec)",
+   "why": "Subscription levels and listing gains are a real-time gauge of retail and institutional risk appetite."
+  },
+  {
+   "item": "PSU bank FII-cap decision and Bank of Maharashtra follow-up",
+   "why": "Clarity on raising the foreign-investment limit in PSU banks from 20 to 49 percent could reverse today's 4 percent sector fall; more cyber-incident disclosures would extend it."
+  },
+  {
+   "item": "Anthropic's first day in the Nasdaq-100 (21 Dec) and holiday-shortened US trading (early close Thursday, closed Friday for Christmas)",
+   "why": "Index-inclusion flows and thin holiday liquidity can exaggerate moves."
+  },
+  {
+   "item": "FII flow trend and USD/INR",
+   "why": "FIIs have been December buyers; a stronger dollar after BoJ/Fed tightening could reverse that."
+  },
+  {
+   "item": "Adani group block-deal follow-through",
+   "why": "Identity of seller and buyers, and whether more supply comes, will shape group stocks and sentiment."
+  }
+ ]
 }
