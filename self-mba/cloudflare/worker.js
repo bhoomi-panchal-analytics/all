@@ -184,12 +184,13 @@ const SYMBOLS = {
   currencies: [['INR=X', 'USD/INR'], ['EURINR=X', 'EUR/INR'], ['EURUSD=X', 'EUR/USD'], ['JPY=X', 'USD/JPY'], ['DX-Y.NYB', 'US Dollar Index'], ['^TNX', 'US 10-year yield', '', '%'], ['BTC-USD', 'Bitcoin', '$', '']],
 };
 const FEEDS = [
-  ['finance', 'India business finance stocks banks when:1d'],
-  ['geopolitics', 'geopolitics OR sanctions OR war OR diplomacy OR tariffs when:1d'],
-  ['ai_tech', 'artificial intelligence technology companies when:1d'],
-  ['economics', 'economy inflation RBI Federal Reserve GDP when:1d'],
-  ['markets', 'Sensex OR Nifty when:1d'],
-  ['ipo', 'IPO India subscription listing when:1d'],
+  // [category, Google News search, fallback publisher feed, optional filter for the fallback]
+  ['finance', 'India business finance stocks banks when:1d', 'https://www.livemint.com/rss/companies'],
+  ['geopolitics', 'geopolitics OR sanctions OR war OR diplomacy OR tariffs when:1d', 'https://feeds.bbci.co.uk/news/world/rss.xml'],
+  ['ai_tech', 'artificial intelligence technology companies when:1d', 'https://www.livemint.com/rss/technology'],
+  ['economics', 'economy inflation RBI Federal Reserve GDP when:1d', 'https://www.livemint.com/rss/economy'],
+  ['markets', 'Sensex OR Nifty when:1d', 'https://www.livemint.com/rss/markets'],
+  ['ipo', 'IPO India subscription listing when:1d', 'https://www.livemint.com/rss/markets', /\bIPO\b/i],
 ];
 const LESSONS = [
   'A good investor studies what happened. A great investor studies why it happened, what was already priced in, and what could happen next.',
@@ -221,33 +222,42 @@ async function quote([sym, name, pre = '', suf = ''], india) {
 }
 const unent = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).trim();
 const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)); return m ? unent(m[1]) : ''; };
-async function feed(q, seen) {
-  try {
-    const r = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`, { headers: UA });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const xml = await r.text(), out = [];
-    for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
-      const it = m[1], src = tag(it, 'source'); let h = tag(it, 'title');
-      if (src && h.endsWith(' - ' + src)) h = h.slice(0, -(src.length + 3));
-      const key = h.toLowerCase().replace(/\W+/g, ' ').slice(0, 70);
-      if (!h || seen.has(key)) continue; seen.add(key);
-      const pub = new Date(tag(it, 'pubDate'));
-      const link = tag(it, 'link');
-      out.push({ h, s: `${src || 'News'} · ${isNaN(pub) ? '' : pub.toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' IST'}`, src: { name: src || 'Read the article', url: /^https:\/\//.test(link) ? link : '' }, date: isNaN(pub) ? '' : istDate(pub) });
-      if (out.length === 5) break;
-    }
-    return out;
-  } catch (e) { return []; }
+async function rss(url, seen, fallbackName, filter) {
+  const r = await fetch(url, { headers: UA });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const xml = await r.text(), out = [];
+  for (const m of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+    const it = m[1], src = tag(it, 'source') || fallbackName; let h = tag(it, 'title');
+    if (src && h.endsWith(' - ' + src)) h = h.slice(0, -(src.length + 3));
+    if (!h || (filter && !filter.test(h))) continue;
+    const key = h.toLowerCase().replace(/\W+/g, ' ').slice(0, 70);
+    if (seen.has(key)) continue; seen.add(key);
+    const pub = new Date(tag(it, 'pubDate'));
+    const link = tag(it, 'link');
+    out.push({ h, s: `${src || 'News'}${isNaN(pub) ? '' : ' · ' + pub.toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' IST'}`, src: { name: src || 'Read the article', url: /^https:\/\//.test(link) ? link : '' }, date: isNaN(pub) ? '' : istDate(pub) });
+    if (out.length === 5) break;
+  }
+  return out;
+}
+async function feed([cat, q, fallback, filter], seen, errs) {
+  let out = [];
+  try { out = await rss(`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`, seen); }
+  catch (e) { errs.push(`${cat}: Google News ${e.message || e}`); }
+  if (out.length < 3 && fallback) {
+    try { out = out.concat(await rss(fallback, seen, new URL(fallback).hostname.replace(/^www\.|^feeds\./, ''), filter)).slice(0, 5); }
+    catch (e) { errs.push(`${cat}: ${new URL(fallback).hostname} ${e.message || e}`); }
+  }
+  return out;
 }
 
 async function buildSnapshot(env) {
-  const now = new Date(), date = istDate(now), seen = new Set();
+  const now = new Date(), date = istDate(now), seen = new Set(), errs = [];
   const [india, global, commodities, currencies, ...heads] = await Promise.all([
     Promise.all(SYMBOLS.india.map(s => quote(s, true))),
     Promise.all(SYMBOLS.global.map(s => quote(s))),
     Promise.all(SYMBOLS.commodities.map(s => quote(s))),
     Promise.all(SYMBOLS.currencies.map(s => quote(s, s[0].includes('INR')))),
-    ...FEEDS.map(([, q]) => feed(q, seen)),
+    ...FEEDS.map(f => feed(f, seen, errs)),
   ]);
   const headlines = Object.fromEntries(FEEDS.map(([k], i) => [k, heads[i]]));
   const doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5);
@@ -265,6 +275,7 @@ async function buildSnapshot(env) {
       'Pick one IPO or company in the news. What would you need to know before valuing it?',
     ],
     caveats: 'Collected automatically by your Cloudflare Worker. Prices come from Yahoo Finance chart data and may be delayed, adjusted or missing; the time shown is the exchange’s local time of the last price. Headlines are the top Google News search results per category: titles only, not checked or summarised, so read the source before relying on one. There is no structured IPO table in automatic snapshots: check NSE, BSE or a tracker such as Chittorgarh for dates, price bands and subscription.',
+    feedErrors: errs,
     sources: [{ name: 'Yahoo Finance (chart data)', url: 'https://finance.yahoo.com/' }, { name: 'Google News search', url: 'https://news.google.com/' }],
   };
   await env.DB.prepare('INSERT INTO docs(path,parent,body,updated) VALUES(?,?,?,?) ON CONFLICT(path) DO UPDATE SET body=excluded.body, updated=excluded.updated')
